@@ -4,7 +4,6 @@ Pemutar musik lokal untuk Android. Membaca lagu dari penyimpanan internal dan ka
 
 ## Screenshot
 
-| Beranda |
 |---|
 | ![App](docs/screenshots/img-app.jpg) |
 
