@@ -6,7 +6,7 @@ Pemutar musik lokal untuk Android. Membaca lagu dari penyimpanan internal dan ka
 
 | Beranda | Full player | Equalizer |
 |---|---|---|
-| ![Beranda](docs/screenshots/beranda.png) | ![Player](docs/screenshots/player.png) | ![Equalizer](docs/screenshots/equalizer.png) |
+| ![App](docs/screenshots/img-app.jpg) |
 
 ## Fitur
 
